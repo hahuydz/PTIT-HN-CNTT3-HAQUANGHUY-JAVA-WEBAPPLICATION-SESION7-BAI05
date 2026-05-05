@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2>Combo đã tạo</h2>
+
+<p th:text="${combo.name}"></p>
+
+<ul>
+  <li th:each="item : ${combo.itemList}" th:text="${item}"></li>
+</ul>
+
+<img th:src="@{${combo.bannerPath}}" width="300"/>
+</body>
+</html>
